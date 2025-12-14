@@ -1,0 +1,147 @@
+
+
+header {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 32rem;
+    height: 33rem;
+    text-align: center;
+    background: linear-gradient(
+        207.8deg,
+        var(--text-primary) 16%,
+        var(--primary-color) 100%
+    );
+}
+
+.header__title-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    max-width: 900px;
+    min-width: 288px;
+    margin-top: 40px;
+}
+
+@media (min-width: 768px) {
+    .header__title-container {
+        width: 80%;
+    }
+}
+
+
+
+main {
+    width: 100%;
+    min-width: 320px;
+    background-color: var(--bg-secondary);
+}
+
+
+
+.exchange {
+    padding: 80px 0 40px;
+    text-align: center;
+}
+
+
+
+.benefits {
+    padding: 80px 0 40px;
+    background-color: var(--text-primary);
+}
+
+
+
+@media (min-width: 768px) {
+    .benefits__cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .benefits__cards {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .benefits__content {
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+}
+
+
+
+.bitcoin__img-container {
+    width: 100%;
+    height: 50vh; 
+    background-image: url('https://res.cloudinary.com/cflores/image/upload/v1765639574/mobile-firts/bitcoinbaby_kbogfv.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+@media (min-width: 768px) {
+    .bitcoin__img-container {
+        height: 60vh;
+    }
+}
+
+
+@media (min-width: 1024px) {
+    .bitcoin__img-container {
+        height: 70vh;
+    }
+}
+
+
+@media (min-width: 1366px) {
+    .bitcoin__img-container {
+        height: 80vh;
+    }
+}
+
+
+
+.plans {
+    padding: 80px 0 40px;
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .carousel__button {
+        display: none;
+    }
+
+    .plan__card {
+        display: block !important;
+    }
+
+    .plans__slider-container {
+        justify-content: center;
+        gap: 2rem;
+    }
+}
+
+
+@media (min-width: 1024px) {
+    .plans__slider-container {
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+}
+
+
+
+@media (min-width: 768px) {
+    .footer__content {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
